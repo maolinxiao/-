@@ -1,0 +1,2 @@
+amcp_validation	train_samples	 validation_file:"a2a_fuxian/data/processed/a2a_features_fixed.tsv.bz2"
+sampleID	real_class	p(0)	p(1)
